@@ -1,0 +1,81 @@
+# Dependencies
+node_modules/
+.next/
+.nuxt/
+.cache/
+
+# Build outputs
+dist/
+build/
+out/
+
+# Environment variables
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+lerna-debug.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by tools like istanbul
+coverage/
+*.lcov
+
+# Next.js
+.next/
+.next/cache/
+
+# Production
+.next/standalone/
+
+# Debug
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Local environment
+.DS_Store
+*.pem
+
+# Temporary files
+*.tmp
+*.temp
+
+# System files
+Thumbs.db
+Desktop.ini
+
+# IDE
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Testing
+cypress/videos/
+cypress/screenshots/
+
+# TypeScript
+*.tsbuildinfo
+
+# Optional
+*.log
+config.bat
